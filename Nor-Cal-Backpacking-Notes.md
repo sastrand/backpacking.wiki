@@ -12,6 +12,7 @@
 * About one mile out the third day
 * [Wilderness permit required](https://www.fs.usda.gov/detailfull/stanislaus/specialplaces/?cid=stelprdb5361242)
 * About 3:15 from SF ([directions](https://www.google.com/maps/dir/San+Francisco,+CA+94103/38.69506,-119.98948/@38.2248021,-121.8599351,9z/data=!3m1!4b1!4m8!4m7!1m5!1m1!1s0x8085809d33a9d9d3:0x1bc69ffc318e659b!2m2!1d-122.4099154!2d37.7726402!1m0?entry=ttu))
+* Still TBD: climate details, fires?, permits available?, camping areas near lakes?
 
 ![route](https://github.com/sastrand/backpacking/blob/main/fourth_of_july_lake_loop.png)
 The purple route is the Fourth of July Lake Loop. The orange circles are water sources we couple (presumably?) camp next to. The daily distances above assume we hike the loop couter-clockwise. <br>
