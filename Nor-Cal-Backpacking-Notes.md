@@ -2,7 +2,7 @@
 * 105,165 acre wilderness area within the Stanislaus, Eldorado and Toiyabe NFs. Just south of Lake Tahoe.
 * [USFS](https://www.fs.usda.gov/detail/eldorado/specialplaces/?cid=fsbdev7_019063)
 * [climate](https://en.wikipedia.org/wiki/Mokelumne_Wilderness#Climate)
-    - TLDR Averages: Sep Hi 64 Low 40; Oct Hi 53, Low 20
+    - averages: Sep Hi 64 Low 40; Oct Hi 53, Low 20
 * [map](https://www.fs.usda.gov/Internet/FSE_DOCUMENTS/stelprdb5403399.pdf)
 
 [Fourth of July Lake Loop](https://www.alltrails.com/trail/us/california/fourth-of-july-lake-loop)
@@ -24,5 +24,5 @@
 * [Trail Head Info](https://www.fs.usda.gov/Internet/FSE_DOCUMENTS/stelprdb5390337.pdf)
 * [Regulations overview](https://www.fs.usda.gov/Internet/FSE_DOCUMENTS/fseprd1191955.pdf)
 * [climate](https://www.weatherworld.com/climate-averages/ca/emigrant+wilderness.html)
-    - TLDR Averages: Sep Hi 74, Low 50; Oct Hi 64, Low 41.
+    - averages: Sep Hi 74, Low 50; Oct Hi 64, Low 41.
 * [map](https://www.fs.usda.gov/Internet/FSE_DOCUMENTS/stelprdb5403398.pdf)
