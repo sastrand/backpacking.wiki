@@ -5,7 +5,7 @@
     - averages: Sep Hi 64 Low 40; Oct Hi 53, Low 20
 * [map](https://www.fs.usda.gov/Internet/FSE_DOCUMENTS/stelprdb5403399.pdf)
 
-**[Fourth of July Lake Loop](https://www.alltrails.com/trail/us/california/fourth-of-july-lake-loop)**
+**[Route: Fourth of July Lake Loop](https://www.alltrails.com/trail/us/california/fourth-of-july-lake-loop)**
 * 14.7 mile loop 
 * 2.5 miles the first night to the lake
 * 11 miles the second day
@@ -27,5 +27,6 @@ The purple route is the Fourth of July Lake Loop. The orange circles are water s
     - averages: Sep Hi 74, Low 50; Oct Hi 64, Low 41.
 * [map](https://www.fs.usda.gov/Internet/FSE_DOCUMENTS/stelprdb5403398.pdf)
 
-**Route?**
+**Route: TBD**
+
 We did a two day trip here in 2023. It was great. I would totally go back!
