@@ -16,10 +16,13 @@
     - 9 miles back out the third day
 * Pros, a bit more off the beaten path, I think.
 
-![route](https://github.com/sastrand/backpacking/blob/main/toejam_lake.png)
+<img src="https://github.com/sastrand/backpacking/blob/main/toejam_elev.png" width="500px">
+<br>
+<img src="https://github.com/sastrand/backpacking/blob/main/toejam_lake.png" width="500px">
+
 The purple is the route. The orange circles are water sources we couple (presumably?) camp next to. <br>
 [PDF](https://github.com/sastrand/backpacking/blob/main/toejam_lake.pdf)
-![elev](https://github.com/sastrand/backpacking/blob/main/toejam_elev.png)
+
 
 ## [Route: Crabtree and Bell Meadow Loop](https://www.alltrails.com/explore/trail/us/california/crabtree-and-bell-meadow-trail-loop)
 * 19 mile loop
@@ -27,10 +30,12 @@ The purple is the route. The orange circles are water sources we couple (presuma
 * Five ponds/lakes spaced pretty evenly along the route, making for flexible milage per day
 * Lots of options for extending the loop or cutting it short (shown in red)
 
-![route](https://github.com/sastrand/backpacking/blob/main/crabtree.png)
+<img src="https://github.com/sastrand/backpacking/blob/main/crabtree_elev.png" width="500px">
+<br>
+<img src="https://github.com/sastrand/backpacking/blob/main/crabtree.png" width="500px">
+
 The purple is the route. The orange circles are water sources we couple (presumably?) camp next to. <br>
 [PDF](https://github.com/sastrand/backpacking/blob/main/crabtree.pdf)
-![elev](https://github.com/sastrand/backpacking/blob/main/crabtree_elev.png)
 
 ## [Route: Chewing Gum Lake from Crabtree TH](https://www.alltrails.com/explore/trail/us/california/chewing-gum-lake-from-crabtree-th)
 * 13 mile loop
@@ -56,10 +61,12 @@ The purple is the route. The orange circles are water sources we couple (presuma
 * About 3:15 from SF ([directions](https://www.google.com/maps/dir/San+Francisco,+CA+94103/38.69506,-119.98948/@38.2248021,-121.8599351,9z/data=!3m1!4b1!4m8!4m7!1m5!1m1!1s0x8085809d33a9d9d3:0x1bc69ffc318e659b!2m2!1d-122.4099154!2d37.7726402!1m0?entry=ttu))
 * Still TBD: climate details, fires?, permits available?, camping areas near lakes?
 
-![route](https://github.com/sastrand/backpacking/blob/main/fourth_of_july_lake_loop.png)
+<img src="https://github.com/sastrand/backpacking/blob/main/fourth_of_july_elev.png" width="500px">
+<br>
+<img src="https://github.com/sastrand/backpacking/blob/main/fourth_of_july_lake_loop.png" width="500px">
+
 The purple is the route. The orange circles are water sources we couple (presumably?) camp next to. <br>
 [PDF](https://github.com/sastrand/backpacking/blob/main/fourth_of_july_lake_loop.pdf)
-![elev](https://github.com/sastrand/backpacking/blob/main/fourth_of_july_elev.png)
 
 ## [Route: Lost Lakes via PCT Carson Pass](https://www.alltrails.com/explore/trail/us/california/lost-lakes-via-pct-carson-pass)
 * 16 mile out-and-back on the PCT (8 miles each way)
@@ -68,10 +75,13 @@ The purple is the route. The orange circles are water sources we couple (presuma
     - 1.2 miles the first day
     - About six miles to lake the second day plus some day hikes
     - 8 miles back out the third day
-![route](https://github.com/sastrand/backpacking/blob/main/lost_lake_out_and_back.png)
+
+<img src="https://github.com/sastrand/backpacking/blob/main/lost_lakes_elev.png" width="500px">
+<br>
+<img src="https://github.com/sastrand/backpacking/blob/main/lost_lake_out_and_back.png" width="500px">
+
 The purple is the route. The orange circles are water sources we couple (presumably?) camp next to. <br>
 [PDF](https://github.com/sastrand/backpacking/blob/main/lost_lake_out_and_back.pdf)
-![elev](https://github.com/sastrand/backpacking/blob/main/lost_lakes_elev.png)
 
 # Part 3: Stanislas National Forrest - Carson-Iceberg
 * Wilderness area partially contained in the Stanislas National Forrest
@@ -87,4 +97,4 @@ No routes found so far.
 * TBD: rive is not seasonal?
 * Pretty moderate elevation changes
 
-![elev](https://github.com/sastrand/backpacking/blob/main/lyons_lake.png)
+<img src="https://github.com/sastrand/backpacking/blob/main/lyons_lake_elev.png" width="500px">
