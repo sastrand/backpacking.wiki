@@ -1,12 +1,54 @@
-## Mokelumne Wilderness
+# Part 1: Stanislas National Forrest - Emigrant Wilderness
+* 113,000 acre wilderness area entirely within the Stanislaus NF.
+* [USFS](https://www.fs.usda.gov/detail/stanislaus/specialplaces/?cid=fseprd520744)
+* [Trail Head Info](https://www.fs.usda.gov/Internet/FSE_DOCUMENTS/stelprdb5390337.pdf)
+* [Regulations overview](https://www.fs.usda.gov/Internet/FSE_DOCUMENTS/fseprd1191955.pdf)
+* [climate](https://www.weatherworld.com/climate-averages/ca/emigrant+wilderness.html)
+    - averages: Sep Hi 74, Low 50; Oct Hi 64, Low 41.
+* [map](https://www.fs.usda.gov/Internet/FSE_DOCUMENTS/stelprdb5403398.pdf)
+
+## [Route: Toejam Lake from Gianelli Trailhead](https://www.alltrails.com/explore/trail/us/california/toejam-lake-from-gianelli-trailhead)
+* 18 mile out-and-back (9 miles each way)
+* 2900 feet elevation change
+* Assuming we want to camp near water, we could do a route like:
+    - 2.2 miles the first day
+    - About seven miles to lake the second day plus some day hikes
+    - 9 miles back out the third day
+* Pros, a bit more off the beaten path, I think.
+
+![route](https://github.com/sastrand/backpacking/blob/main/toejam_lake.png)
+The purple is the route. The orange circles are water sources we couple (presumably?) camp next to. <br>
+[PDF](https://github.com/sastrand/backpacking/blob/main/toejam_lake.pdf)
+![elev](https://github.com/sastrand/backpacking/blob/main/toejam_elev.png)
+
+## [Route: Crabtree and Bell Meadow Loop](https://www.alltrails.com/explore/trail/us/california/crabtree-and-bell-meadow-trail-loop)
+* 19 mile loop
+* 3100 feet elevation change
+* Five ponds/lakes spaced pretty evenly along the route, making for flexible milage per day
+* Lots of options for extending the loop or cutting it short (shown in red)
+
+![route](https://github.com/sastrand/backpacking/blob/main/crabtree.png)
+The purple is the route. The orange circles are water sources we couple (presumably?) camp next to. <br>
+[PDF](https://github.com/sastrand/backpacking/blob/main/crabtree.pdf)
+![elev](https://github.com/sastrand/backpacking/blob/main/crabtree_elev.png)
+
+## [Route: Chewing Gum Lake from Crabtree TH](https://www.alltrails.com/explore/trail/us/california/chewing-gum-lake-from-crabtree-th)
+* 13 mile loop
+* 2600 feet elevation change
+* Might be lacking water, though
+
+![elev](https://github.com/sastrand/backpacking/blob/main/chewing_gum.png)
+
+# Part 2: Stanislas National Forrest - Mokelumne Wilderness 
 * 105,165 acre wilderness area within the Stanislaus, Eldorado and Toiyabe NFs. Just south of Lake Tahoe.
 * [USFS](https://www.fs.usda.gov/detail/eldorado/specialplaces/?cid=fsbdev7_019063)
 * [climate](https://en.wikipedia.org/wiki/Mokelumne_Wilderness#Climate)
     - averages: Sep Hi 64 Low 40; Oct Hi 53, Low 20
 * [map](https://www.fs.usda.gov/Internet/FSE_DOCUMENTS/stelprdb5403399.pdf)
 
-**[Route: Fourth of July Lake Loop](https://www.alltrails.com/trail/us/california/fourth-of-july-lake-loop)**
+## [Route: Fourth of July Lake Loop](https://www.alltrails.com/explore/trail/us/california/fourth-of-july-lake-loop)
 * 14.7 mile loop 
+* 3300 feet elevation change
 * 2.5 miles the first night to the lake
 * 11 miles the second day
 * About one mile out the third day
@@ -15,19 +57,34 @@
 * Still TBD: climate details, fires?, permits available?, camping areas near lakes?
 
 ![route](https://github.com/sastrand/backpacking/blob/main/fourth_of_july_lake_loop.png)
-The purple route is the Fourth of July Lake Loop. The orange circles are water sources we couple (presumably?) camp next to. The daily distances above assume we hike the loop couter-clockwise. <br>
-[PDF](https://github.com/sastrand/backpacking/blob/main/fourth_of_july_lake_loop.pdf),
-[Original NFS map](https://www.fs.usda.gov/Internet/FSE_DOCUMENTS/stelprdb5403399.pdf)
+The purple is the route. The orange circles are water sources we couple (presumably?) camp next to. <br>
+[PDF](https://github.com/sastrand/backpacking/blob/main/fourth_of_july_lake_loop.pdf)
+![elev](https://github.com/sastrand/backpacking/blob/main/fourth_of_july_elev.png)
 
-## Emigrant Wilderness
-* 113,000 acre wilderness area within the Stanislaus NF.
-* [USFS](https://www.fs.usda.gov/detail/stanislaus/specialplaces/?cid=fseprd520744)
-* [Trail Head Info](https://www.fs.usda.gov/Internet/FSE_DOCUMENTS/stelprdb5390337.pdf)
-* [Regulations overview](https://www.fs.usda.gov/Internet/FSE_DOCUMENTS/fseprd1191955.pdf)
-* [climate](https://www.weatherworld.com/climate-averages/ca/emigrant+wilderness.html)
-    - averages: Sep Hi 74, Low 50; Oct Hi 64, Low 41.
-* [map](https://www.fs.usda.gov/Internet/FSE_DOCUMENTS/stelprdb5403398.pdf)
+## [Route: Lost Lakes via PCT Carson Pass](https://www.alltrails.com/explore/trail/us/california/lost-lakes-via-pct-carson-pass)
+* 16 mile out-and-back on the PCT (8 miles each way)
+* 2700 feet elevation change
+* Assuming we want to camp near water, we could do a route like:
+    - 1.2 miles the first day
+    - About six miles to lake the second day plus some day hikes
+    - 8 miles back out the third day
+![route](https://github.com/sastrand/backpacking/blob/main/lost_lake_out_and_back.png)
+The purple is the route. The orange circles are water sources we couple (presumably?) camp next to. <br>
+[PDF](https://github.com/sastrand/backpacking/blob/main/lost_lake_out_and_back.pdf)
+![elev](https://github.com/sastrand/backpacking/blob/main/lost_lakes_elev.png)
 
-**Route: TBD**
+# Part 3: Stanislas National Forrest - Carson-Iceberg
+* Wilderness area partially contained in the Stanislas National Forrest
 
-We did a two day trip here in 2023. It was great. I would totally go back!
+No routes found so far.
+
+# Part 4: Stanislas National Forrest - Non-wilderness Areas
+
+## [Route: Lyons Lake to Fraser Flat](https://www.alltrails.com/explore/trail/us/california/lyons-lake-to-fraser-flat)
+* 20 mile out-and-back (10 each way)
+* 1200 feet elevation change
+* Follows a river the whole way, so likely good access to water
+* TBD: rive is not seasonal?
+* Pretty moderate elevation changes
+
+![elev](https://github.com/sastrand/backpacking/blob/main/lyons_lake.png)
