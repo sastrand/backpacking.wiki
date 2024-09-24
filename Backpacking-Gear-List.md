@@ -51,7 +51,8 @@
 
 ## Not listed
 * Food
-* Chocolate, candied ginger, salty snacks
+* Chocolate, candied ginger, salty snacks (Trader Joes is a good option)
+* Packets of sweetened condensed milk for coffee
 * Backpack
 * Rx
 * If using AllTrails, download maps before leaving
